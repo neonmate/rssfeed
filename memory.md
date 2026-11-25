@@ -3,10 +3,22 @@
 Notes carried between runs. Rewrite stale entries; keep this file short.
 
 ## State
-- Last successful run: 2026-11-18
-- Items in feed.xml: 17
+- Last successful run: 2026-11-25
+- Items in feed.xml: 29
 
 ## Recently published URLs (last ~100)
+- https://www.augsburger-allgemeine.de/augsburg/weg-damit-warum-der-abriss-der-stadtsparkasse-am-koenigsplatz-zu-begruessen-ist-1-115732356
+- https://www.augsburger-allgemeine.de/augsburg/christkindlesmarkt-augsburg-2026-oeffnungszeiten-engelesspiel-und-anreise-1-115599574
+- https://www.augsburger-allgemeine.de/augsburg/fast-jeder-hier-braucht-wirklich-hilfe-so-laeuft-die-behandlung-in-der-augsburger-akutpraxis-1-115551289
+- https://www.augsburger-allgemeine.de/augsburg/stadt-augsburg-kassiert-nach-reform-mehr-grundsteuer-ein-stadtrat-hat-dagegen-geklagt-115721016
+- https://www.augsburger-allgemeine.de/mediathek/augsburg-video-journalismus/video-115758215
+- https://www.augsburger-allgemeine.de/mediathek/a-tv/video-115729787
+- https://www.augsburger-allgemeine.de/augsburg/innenstadt-adventszauber-weihnachtsbazar-im-rokokogarten-115754976
+- https://www.augsburger-allgemeine.de/augsburg/augsburg-innenstadt-literaturkreis-in-der-stadtbuecherei-diskutiert-buch-zum-ukraine-krieg-115754942
+- https://www.augsburger-allgemeine.de/augsburg/kultur/wenn-kafka-zum-druecken-des-roten-knopfes-draengt-die-digitale-installation-kafka-ich-verfuehrt-zum-mitmachen-115756389
+- https://www.augsburger-allgemeine.de/augsburg/kultur/neue-konzertreihe-augsburger-mozart-winter-diese-jahreszeit-legt-vielversprechend-los-115748537
+- https://www.augsburger-allgemeine.de/augsburg/kultur/mehr-als-nur-grosse-genesis-momente-ray-wilson-spielt-sich-im-spectrum-in-augsburg-frei-115748579
+- https://www.augsburger-allgemeine.de/bayern/markus-blume-vor-besuch-bei-maischberger-absolute-mehrheit-fuer-die-csu-sollten-uns-realistische-ziele-setzen-115743134
 - https://www.augsburger-allgemeine.de/augsburg/ecki-diehl-augsburg-gestorben-nachruf-tot-trauer-ehc-koenigsbrunn-6-115686688
 - https://www.augsburger-allgemeine.de/augsburg/aus-dem-eigenheim-in-eine-kleine-wohnung-diese-senioren-sind-mit-ihrem-wohnprojekt-gluecklich-2-115634840
 - https://www.augsburger-allgemeine.de/augsburg/baeckerei-via-bakery-eroeffnet-zweite-filiale-im-augsburger-bismarckviertel-1-115674115
