@@ -3,10 +3,22 @@
 Notes carried between runs. Rewrite stale entries; keep this file short.
 
 ## State
-- Last successful run: 2026-11-25
-- Items in feed.xml: 29
+- Last successful run: 2026-12-02
+- Items in feed.xml: 41
 
 ## Recently published URLs (last ~100)
+- https://www.augsburger-allgemeine.de/augsburg/wo-sollen-wir-denn-hingehen-einer-der-letzten-schuhmacher-in-augsburg-kann-nicht-aufhoeren-1-115673388
+- https://www.augsburger-allgemeine.de/augsburg/beliebte-pizzakette-eroeffnet-rathausplatz-im-frueheren-cafe-eber-sieht-es-jetzt-komplett-anders-aus-5-115779133
+- https://www.augsburger-allgemeine.de/augsburg/in-diesem-augsburger-neubauviertel-gibt-es-nur-noch-fuer-jede-zweite-wohnung-einen-parkplatz-115797158
+- https://www.augsburger-allgemeine.de/mediathek/augsburg-videos/video-115783897
+- https://www.augsburger-allgemeine.de/mediathek/augsburg-video-journalismus/video-115783865
+- https://www.augsburger-allgemeine.de/augsburg/augsburg-innenstadt-human-rights-drinks-politisches-pub-quiz-zum-tag-der-menschenrechte-115805835
+- https://www.augsburger-allgemeine.de/augsburg/augsburg-innenstadt-weihnachtspakete-fuer-die-ukraine-fuenfte-hilfsaktion-startet-115796189
+- https://www.augsburger-allgemeine.de/augsburg/augsburg-innenstadt-adventsimpulse-unter-freiem-himmel-115795267
+- https://www.augsburger-allgemeine.de/augsburg/kultur/von-augsburg-ueber-amsterdam-nach-london-was-die-band-marcoca-auf-ihrer-europatour-erlebte-115800607
+- https://www.augsburger-allgemeine.de/augsburg/kultur/architektenwerkstatt-entwirft-visionen-fuer-augsburgs-ackermann-strasse-115777711
+- https://www.augsburger-allgemeine.de/augsburg/kultur/der-neue-zauberer-von-oz-am-staatstheater-augsburg-ist-das-perfekte-vorweihnachtsstueck-115791830
+- https://www.augsburger-allgemeine.de/bayern/bahn-ministerpraesident-markus-soeder-fordert-schnelleren-ausbau-fuer-olympia-in-muenchen-115804025
 - https://www.augsburger-allgemeine.de/augsburg/weg-damit-warum-der-abriss-der-stadtsparkasse-am-koenigsplatz-zu-begruessen-ist-1-115732356
 - https://www.augsburger-allgemeine.de/augsburg/christkindlesmarkt-augsburg-2026-oeffnungszeiten-engelesspiel-und-anreise-1-115599574
 - https://www.augsburger-allgemeine.de/augsburg/fast-jeder-hier-braucht-wirklich-hilfe-so-laeuft-die-behandlung-in-der-augsburger-akutpraxis-1-115551289

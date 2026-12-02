@@ -13,3 +13,6 @@ Each run appends an entry: start time, what was done, duration, and any errors o
 
 ## 2026-11-25 08:03 UTC
 - Fetched 18, new 17, kept 12. Dropped: duplicate 2, clickbait 1, police 0, sensational 2. No errors.
+
+## 2026-12-02 UTC
+- Fetched 18, new 17, kept 12. Dropped: duplicate 2, clickbait 1, police 0, sensational 2. No errors.
