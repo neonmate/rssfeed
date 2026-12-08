@@ -32,5 +32,5 @@ Judge each item by its title and description from the source feed.
 
 - Never invent items or URLs; only republish what is in the source feeds.
 - If no new items remain after filtering, leave `feed.xml` unchanged, still log the run, and finish normally.
-- Commit and push directly to `main`. Never create or push to any other branch, and don't open pull requests.
+- Your session may force you to work on its own branch (for example `claude/...`). Commit there first. Then merge that branch into `main` and push `main` (`git checkout main && git merge <your-branch> && git push origin main`). Delivering to `main` is part of this task and is explicitly authorized here. Don't open pull requests or create other branches.
 - Be concise. Don't edit this file.
