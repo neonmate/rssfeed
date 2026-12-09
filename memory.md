@@ -3,10 +3,20 @@
 Notes carried between runs. Rewrite stale entries; keep this file short.
 
 ## State
-- Last successful run: 2026-12-02
-- Items in feed.xml: 41
+- Last successful run: 2026-12-09
+- Items in feed.xml: 51
 
 ## Recently published URLs (last ~100)
+- https://www.augsburger-allgemeine.de/augsburg/baufirma-bei-der-augsburger-theatersanierung-steckt-in-finanziellen-schwierigkeiten-1-115835134
+- https://www.augsburger-allgemeine.de/mediathek/augsburg-videos/video-115854071
+- https://www.augsburger-allgemeine.de/mediathek/augsburg-videos/video-115808803
+- https://www.augsburger-allgemeine.de/augsburg/herrenbach-silvesterfeier-der-kirchengemeinde-115839822
+- https://www.augsburger-allgemeine.de/augsburg/augsburg-goeggingen-adventssingen-licht-in-der-dunkelheit-115839814
+- https://www.augsburger-allgemeine.de/augsburg/augsburg-goeggingen-swinging-christmas-im-bigband-sound-115827700
+- https://www.augsburger-allgemeine.de/augsburg/kultur/brechtfestival-2027-in-augsburg-was-hinter-dem-motto-ich-steckt-115853345
+- https://www.augsburger-allgemeine.de/augsburg/kultur/stichhaltig-aufgefuehrt-gustav-mahlers-6-sinfonie-unter-domonkos-heja-und-mit-den-augsburger-philharmonikern-115851269
+- https://www.augsburger-allgemeine.de/augsburg/kultur/philipp-wolfrums-vergessenes-weihnachtsmyterium-begeistert-in-der-augsburger-st-anna-kirche-115842940
+- https://www.augsburger-allgemeine.de/bayern/region/so-alt-wie-amerika-gasthof-adler-in-bad-woerishofen-bekommt-neues-konzept-2-115813393
 - https://www.augsburger-allgemeine.de/augsburg/wo-sollen-wir-denn-hingehen-einer-der-letzten-schuhmacher-in-augsburg-kann-nicht-aufhoeren-1-115673388
 - https://www.augsburger-allgemeine.de/augsburg/beliebte-pizzakette-eroeffnet-rathausplatz-im-frueheren-cafe-eber-sieht-es-jetzt-komplett-anders-aus-5-115779133
 - https://www.augsburger-allgemeine.de/augsburg/in-diesem-augsburger-neubauviertel-gibt-es-nur-noch-fuer-jede-zweite-wohnung-einen-parkplatz-115797158
